@@ -18,14 +18,14 @@ msgstr ""
 
 #, c-format
 msgid "make_cache_entry failed for path '%s'"
-msgstr ""
+msgstr "make_cache_entry-ის შესრულება შეუძლებელია გზისთვის '%s'"
 
 msgid "path"
 msgstr ""
 
 #, c-format
 msgid "options '%s' and '%s' cannot be used together"
-msgstr ""
+msgstr "'%s' და '%s' პარამეტრების ერთად გამოყენება შეუძლებელია"
 
 msgid "time"
 msgstr ""
@@ -35,7 +35,7 @@ msgstr ""
 
 #, c-format
 msgid "the option '%s' requires '%s'"
-msgstr ""
+msgstr "'%s' პარამეტრი საჭიროებს '%s'-ს"
 
 #, c-format
 msgid "unable to read %s"
@@ -48,24 +48,24 @@ msgid "dry run"
 msgstr ""
 
 msgid "select hunks interactively"
-msgstr ""
+msgstr "ცვლილებათა ნაწილების ინტერაქტიულად არჩევა"
 
 msgid "auto advance to the next file when selecting hunks interactively"
-msgstr ""
+msgstr "ცვლილებათა ნაწილების ინტერაქტიული არჩევისას მომდევნო ფაილზე ავტომატურად გადასვლა"
 
 #, c-format
 msgid "'%s' cannot be negative"
-msgstr ""
+msgstr "'%s' არ შეიძლება უარყოფითი იყოს"
 
 #, c-format
 msgid "'%s' and pathspec arguments cannot be used together"
-msgstr ""
+msgstr "'%s' და pathspec არგუმენტების ერთად გამოყენება შეუძლებელია"
 
 msgid "index file corrupt"
-msgstr ""
+msgstr "ინდექსის ფაილი დაზიანებულია"
 
 msgid "unable to write new index file"
-msgstr ""
+msgstr "ინდექსის ახალი ფაილის ჩაწერა ვერ მოხერხდა"
 
 #, c-format
 msgid "failed to create directory '%s'"
@@ -73,7 +73,7 @@ msgstr ""
 
 #, c-format
 msgid "unable to parse commit %s"
-msgstr ""
+msgstr "%s კომიტის გაანალიზება ვერ მოხერხდა"
 
 #, c-format
 msgid "Could not parse object '%s'."
@@ -87,46 +87,46 @@ msgid "missing value for '%s'"
 msgstr ""
 
 msgid "force progress reporting"
-msgstr ""
+msgstr "მიმდინარეობის შესახებ ინფორმაციის იძულებით ჩვენება"
 
 msgid "rev"
 msgstr ""
 
 msgid "set branch tracking configuration"
-msgstr ""
+msgstr "განშტოების თვალყურის დევნების პარამეტრების დაყენება"
 
 msgid "branch"
-msgstr ""
+msgstr "განშტოება"
 
 msgid "HEAD not found below refs/heads!"
 msgstr ""
 
 msgid "suppress progress reporting"
-msgstr ""
+msgstr "მიმდინარეობის შესახებ ინფორმაციის ჩვენების გამორთვა"
 
 #, c-format
 msgid "path '%s' does not have our version"
-msgstr ""
+msgstr "'%s' გზისთვის ჩვენი მხარის ვერსია არ არსებობს"
 
 #, c-format
 msgid "path '%s' does not have their version"
-msgstr ""
+msgstr "'%s' გზისთვის მეორე მხარის ვერსია არ არსებობს"
 
 #, c-format
 msgid "path '%s' does not have all necessary versions"
-msgstr ""
+msgstr "'%s' გზისთვის ყველა საჭირო ვერსია არ არსებობს"
 
 #, c-format
 msgid "path '%s' does not have necessary versions"
-msgstr ""
+msgstr "'%s' გზისთვის საჭირო ვერსიები არ არსებობს"
 
 #, c-format
 msgid "path '%s': cannot merge"
-msgstr ""
+msgstr "გზა '%s': გაერთიანება შეუძლებელია"
 
 #, c-format
 msgid "Unable to add merge result for '%s'"
-msgstr ""
+msgstr "'%s'-ისთვის გაერთიანების შედეგის დამატება ვერ მოხერხდა"
 
 #, c-format
 msgid "Recreated %d merge conflict"
@@ -1777,8 +1777,8 @@ msgstr "აღურიცხავი შიგთავსი, "
 #, c-format
 msgid "Your stash currently has %d entry"
 msgid_plural "Your stash currently has %d entries"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "stash-ში ამჟამად %d ჩანაწერია"
+msgstr[1] "stash-ში ამჟამად %d ჩანაწერია"
 
 msgid "Submodules changed but not updated:"
 msgstr "ქვემოდულები შეიცვალა, მაგრამ არ განახლებულა:"
@@ -1796,7 +1796,7 @@ msgid ""
 "\n"
 "It took %.2f seconds to compute the branch ahead/behind values.\n"
 "You can use '--no-ahead-behind' to avoid this.\n"
-msgstr ""
+msgstr "\nგანშტოების წინმსწრები და ჩამორჩენილი კომიტების რაოდენობის გამოთვლას %.2f წამი დასჭირდა.\nამის თავიდან ასაცილებლად შეგიძლიათ გამოიყენოთ '--no-ahead-behind'.\n"
 
 msgid "You have unmerged paths."
 msgstr "გაუერთიანებელი გზები გაქვთ."
@@ -1841,8 +1841,8 @@ msgstr "არცერთი ბრძანება არ შესრულ
 #, c-format
 msgid "Last command done (%<PRIuMAX> command done):"
 msgid_plural "Last commands done (%<PRIuMAX> commands done):"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ბოლო შესრულებული ბრძანება (%<PRIuMAX> შესრულებული ბრძანება):"
+msgstr[1] "ბოლო შესრულებული ბრძანებები (%<PRIuMAX> შესრულებული ბრძანება):"
 
 #, c-format
 msgid "  (see more in file %s)"
@@ -1854,8 +1854,8 @@ msgstr "შესასრულებელი ბრძანებები �
 #, c-format
 msgid "Next command to do (%<PRIuMAX> remaining command):"
 msgid_plural "Next commands to do (%<PRIuMAX> remaining commands):"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "შემდეგი შესასრულებელი ბრძანება (%<PRIuMAX> დარჩენილი ბრძანება):"
+msgstr[1] "შემდეგი შესასრულებელი ბრძანებები (%<PRIuMAX> დარჩენილი ბრძანება):"
 
 msgid "  (use \"git rebase --edit-todo\" to view and edit)"
 msgstr "  (სანახავად და შესაცვლელად გამოიყენეთ \"git rebase --edit-todo\")"
@@ -1963,22 +1963,22 @@ msgstr "ამჟამად sparse checkout-ის რეჟიმში ი�
 
 #, c-format
 msgid "You are in a sparse checkout with %d%% of tracked files present."
-msgstr ""
+msgstr "sparse checkout-ის რეჟიმში იმყოფებით, აღრიცხული ფაილების %d%% ხელმისაწვდომია."
 
 msgid "On branch "
 msgstr "მიმდინარე განშტოება: "
 
 msgid "interactive rebase in progress; onto "
-msgstr ""
+msgstr "მიმდინარეობს ინტერაქტიული rebase; სამიზნე: "
 
 msgid "rebase in progress; onto "
-msgstr ""
+msgstr "მიმდინარეობს rebase; სამიზნე: "
 
 msgid "HEAD detached at "
-msgstr ""
+msgstr "HEAD განცალკევებულია ნიშნულზე "
 
 msgid "HEAD detached from "
-msgstr ""
+msgstr "HEAD განცალკევებულია ნიშნულიდან "
 
 msgid "Not currently on any branch."
 msgstr "ამჟამად არცერთ განშტოებაზე არ იმყოფებით."
@@ -1999,46 +1999,46 @@ msgstr "უგულებელყოფილი ფაილები"
 msgid ""
 "It took %.2f seconds to enumerate untracked files,\n"
 "but the results were cached, and subsequent runs may be faster."
-msgstr ""
+msgstr "აღურიცხავი ფაილების ჩამოთვლას %.2f წამი დასჭირდა,\nთუმცა შედეგები ქეშში შეინახა და შემდგომი გაშვება შესაძლოა უფრო სწრაფი იყოს."
 
 #, c-format
 msgid "It took %.2f seconds to enumerate untracked files."
-msgstr ""
+msgstr "აღურიცხავი ფაილების ჩამოთვლას %.2f წამი დასჭირდა."
 
 msgid "See 'git help status' for information on how to improve this."
-msgstr ""
+msgstr "დამატებითი ინფორმაციისთვის იხილეთ 'git help status'."
 
 #, c-format
 msgid "Untracked files not listed%s"
-msgstr ""
+msgstr "აღურიცხავი ფაილები ჩამოთვლილი არ არის%s"
 
 msgid " (use -u option to show untracked files)"
-msgstr ""
+msgstr " (აღურიცხავი ფაილების საჩვენებლად გამოიყენეთ -u პარამეტრი)"
 
 msgid "No changes"
 msgstr "ცვლილებების გარეშე"
 
 #, c-format
 msgid "no changes added to commit (use \"git add\" and/or \"git commit -a\")\n"
-msgstr ""
+msgstr "კომიტისთვის ცვლილებები არ მომზადებულა (გამოიყენეთ \"git add\" ან/და \"git commit -a\")\n"
 
 #, c-format
 msgid "no changes added to commit\n"
-msgstr ""
+msgstr "კომიტისთვის ცვლილებები არ მომზადებულა\n"
 
 #, c-format
 msgid ""
 "nothing added to commit but untracked files present (use \"git add\" to "
 "track)\n"
-msgstr ""
+msgstr "კომიტისთვის არაფერი მომზადებულა, თუმცა არსებობს აღურიცხავი ფაილები (მათ აღსარიცხად გამოიყენეთ \"git add\")\n"
 
 #, c-format
 msgid "nothing added to commit but untracked files present\n"
-msgstr ""
+msgstr "კომიტისთვის არაფერი მომზადებულა, თუმცა არსებობს აღურიცხავი ფაილები\n"
 
 #, c-format
 msgid "nothing to commit (create/copy files and use \"git add\" to track)\n"
-msgstr ""
+msgstr "კომიტისთვის ცვლილებები არ არის (შექმენით/დააკოპირეთ ფაილები და მათ აღსარიცხად გამოიყენეთ \"git add\")\n"
 
 #, c-format
 msgid "nothing to commit\n"
@@ -2046,35 +2046,35 @@ msgstr "კომიტისთვის ცვლილებები არ 
 
 #, c-format
 msgid "nothing to commit (use -u to show untracked files)\n"
-msgstr ""
+msgstr "კომიტისთვის ცვლილებები არ არის (აღურიცხავი ფაილების საჩვენებლად გამოიყენეთ -u)\n"
 
 #, c-format
 msgid "nothing to commit, working tree clean\n"
 msgstr "კომიტისთვის ცვლილებები არ არის, სამუშაო ხე სუფთაა\n"
 
 msgid "No commits yet on "
-msgstr ""
+msgstr "ჯერ არ არის კომიტები განშტოებაზე "
 
 msgid "HEAD (no branch)"
 msgstr "HEAD (განშტოების გარეშე)"
 
 msgid "different"
-msgstr ""
+msgstr "განსხვავებული"
 
 msgid "behind "
-msgstr ""
+msgstr "ჩამორჩება "
 
 msgid "ahead "
-msgstr ""
+msgstr "წინ არის "
 
 #. TRANSLATORS: the action is e.g. "pull with rebase"
 #, c-format
 msgid "cannot %s: You have unstaged changes."
-msgstr ""
+msgstr "ვერ შესრულდება %s: კომიტისთვის მოუმზადებელი ცვლილებები გაქვთ."
 
 msgid "additionally, your index contains uncommitted changes."
-msgstr ""
+msgstr "გარდა ამისა, თქვენი ინდექსი შეიცავს კომიტში შეუტანელ ცვლილებებს."
 
 #, c-format
 msgid "cannot %s: Your index contains uncommitted changes."
-msgstr ""
+msgstr "ვერ შესრულდება %s: თქვენი ინდექსი შეიცავს კომიტში შეუტანელ ცვლილებებს."
