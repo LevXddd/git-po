@@ -1781,10 +1781,10 @@ msgstr[0] ""
 msgstr[1] ""
 
 msgid "Submodules changed but not updated:"
-msgstr ""
+msgstr "ქვემოდულები შეიცვალა, მაგრამ არ განახლებულა:"
 
 msgid "Submodule changes to be committed:"
-msgstr ""
+msgstr "ქვემოდულების კომიტისთვის მომზადებული ცვლილებები:"
 
 msgid ""
 "Do not modify or remove the line above.\n"
@@ -1799,7 +1799,7 @@ msgid ""
 msgstr ""
 
 msgid "You have unmerged paths."
-msgstr ""
+msgstr "გაუერთიანებელი გზები გაქვთ."
 
 msgid "  (fix conflicts and run \"git merge --continue\")"
 msgstr ""
@@ -1808,7 +1808,7 @@ msgid "  (use \"git merge --abort\" to abort the merge)"
 msgstr ""
 
 msgid "All conflicts fixed but you are still merging."
-msgstr ""
+msgstr "ყველა კონფლიქტი მოგვარებულია, მაგრამ გაერთიანება ჯერ არ დასრულებულა."
 
 msgid "  (use \"git merge --continue\" to conclude the merge)"
 msgstr ""
@@ -1817,7 +1817,7 @@ msgid "You are in the middle of an am session."
 msgstr ""
 
 msgid "The current patch is empty."
-msgstr ""
+msgstr "მიმდინარე ცვლილებათა ნაკრები ცარიელია."
 
 msgid "  (fix conflicts and then run \"git am --continue\")"
 msgstr ""
@@ -1836,7 +1836,7 @@ msgid "git-rebase-todo is missing."
 msgstr ""
 
 msgid "No commands done."
-msgstr ""
+msgstr "არცერთი ბრძანება არ შესრულებულა."
 
 #, c-format
 msgid "Last command done (%<PRIuMAX> command done):"
@@ -1849,7 +1849,7 @@ msgid "  (see more in file %s)"
 msgstr ""
 
 msgid "No commands remaining."
-msgstr ""
+msgstr "შესასრულებელი ბრძანებები აღარ დარჩა."
 
 #, c-format
 msgid "Next command to do (%<PRIuMAX> remaining command):"
@@ -1966,7 +1966,7 @@ msgid "You are in a sparse checkout with %d%% of tracked files present."
 msgstr ""
 
 msgid "On branch "
-msgstr ""
+msgstr "მიმდინარე განშტოება: "
 
 msgid "interactive rebase in progress; onto "
 msgstr ""
@@ -1984,16 +1984,16 @@ msgid "Not currently on any branch."
 msgstr ""
 
 msgid "Initial commit"
-msgstr ""
+msgstr "საწყისი კომიტი"
 
 msgid "No commits yet"
-msgstr ""
+msgstr "კომიტები ჯერ არ არის"
 
 msgid "Untracked files"
-msgstr ""
+msgstr "აღურიცხავი ფაილები"
 
 msgid "Ignored files"
-msgstr ""
+msgstr "უგულებელყოფილი ფაილები"
 
 #, c-format
 msgid ""
@@ -2016,7 +2016,7 @@ msgid " (use -u option to show untracked files)"
 msgstr ""
 
 msgid "No changes"
-msgstr ""
+msgstr "ცვლილებების გარეშე"
 
 #, c-format
 msgid "no changes added to commit (use \"git add\" and/or \"git commit -a\")\n"
@@ -2042,7 +2042,7 @@ msgstr ""
 
 #, c-format
 msgid "nothing to commit\n"
-msgstr ""
+msgstr "კომიტისთვის ცვლილებები არ არის\n"
 
 #, c-format
 msgid "nothing to commit (use -u to show untracked files)\n"
@@ -2050,7 +2050,7 @@ msgstr ""
 
 #, c-format
 msgid "nothing to commit, working tree clean\n"
-msgstr ""
+msgstr "კომიტისთვის ცვლილებები არ არის, სამუშაო ხე სუფთაა\n"
 
 msgid "No commits yet on "
 msgstr ""
