@@ -1679,23 +1679,23 @@ msgid "Unmerged paths:"
 msgstr "გაუერთიანებელი გზები:"
 
 msgid "  (use \"git restore --staged <file>...\" to unstage)"
-msgstr ""
+msgstr "  (კომიტისთვის მომზადების გასაუქმებლად გამოიყენეთ \"git restore --staged <file>...\")"
 
 #, c-format
 msgid "  (use \"git restore --source=%s --staged <file>...\" to unstage)"
-msgstr ""
+msgstr "  (კომიტისთვის მომზადების გასაუქმებლად გამოიყენეთ \"git restore --source=%s --staged <file>...\")"
 
 msgid "  (use \"git rm --cached <file>...\" to unstage)"
-msgstr ""
+msgstr "  (კომიტისთვის მომზადების გასაუქმებლად გამოიყენეთ \"git rm --cached <file>...\")"
 
 msgid "  (use \"git add <file>...\" to mark resolution)"
-msgstr ""
+msgstr "  (კონფლიქტის მოგვარებულად აღსანიშნავად გამოიყენეთ \"git add <file>...\")"
 
 msgid "  (use \"git add/rm <file>...\" as appropriate to mark resolution)"
-msgstr ""
+msgstr "  (კონფლიქტის მოგვარებულად აღსანიშნავად გამოიყენეთ შესაბამისი ბრძანება: \"git add/rm <file>...\")"
 
 msgid "  (use \"git rm <file>...\" to mark resolution)"
-msgstr ""
+msgstr "  (კონფლიქტის მოგვარებულად აღსანიშნავად გამოიყენეთ \"git rm <file>...\")"
 
 msgid "Changes to be committed:"
 msgstr "კომიტისთვის მომზადებული ცვლილებები:"
@@ -1704,21 +1704,21 @@ msgid "Changes not staged for commit:"
 msgstr "კომიტისთვის მოუმზადებელი ცვლილებები:"
 
 msgid "  (use \"git add <file>...\" to update what will be committed)"
-msgstr ""
+msgstr "  (კომიტისთვის მომზადებული ცვლილებების გასაახლებლად გამოიყენეთ \"git add <file>...\")"
 
 msgid "  (use \"git add/rm <file>...\" to update what will be committed)"
-msgstr ""
+msgstr "  (კომიტისთვის მომზადებული ცვლილებების გასაახლებლად გამოიყენეთ \"git add/rm <file>...\")"
 
 msgid ""
 "  (use \"git restore <file>...\" to discard changes in working directory)"
-msgstr ""
+msgstr "  (სამუშაო საქაღალდეში ცვლილებების გასაუქმებლად გამოიყენეთ \"git restore <file>...\")"
 
 msgid "  (commit or discard the untracked or modified content in submodules)"
-msgstr ""
+msgstr "  (კომიტში შეიტანეთ ან გააუქმეთ ქვემოდულების აღურიცხავი ან შეცვლილი შიგთავსი)"
 
 #, c-format
 msgid "  (use \"git %s <file>...\" to include in what will be committed)"
-msgstr ""
+msgstr "  (კომიტში შესატანად გამოიყენეთ \"git %s <file>...\")"
 
 msgid "both deleted:"
 msgstr "ორივე მხარის მიერ წაშლილი:"
@@ -1789,7 +1789,7 @@ msgstr "ქვემოდულების კომიტისთვის �
 msgid ""
 "Do not modify or remove the line above.\n"
 "Everything below it will be ignored."
-msgstr ""
+msgstr "არ შეცვალოთ და არ წაშალოთ ზემოთ მოცემული სტრიქონი.\nმის ქვემოთ არსებული ყველაფერი უგულებელყოფილი იქნება."
 
 #, c-format
 msgid ""
@@ -1802,16 +1802,16 @@ msgid "You have unmerged paths."
 msgstr "გაუერთიანებელი გზები გაქვთ."
 
 msgid "  (fix conflicts and run \"git merge --continue\")"
-msgstr ""
+msgstr "  (მოაგვარეთ კონფლიქტები და გაუშვით \"git merge --continue\")"
 
 msgid "  (use \"git merge --abort\" to abort the merge)"
-msgstr ""
+msgstr "  (გაერთიანების შესაწყვეტად გამოიყენეთ \"git merge --abort\")"
 
 msgid "All conflicts fixed but you are still merging."
 msgstr "ყველა კონფლიქტი მოგვარებულია, მაგრამ გაერთიანება ჯერ არ დასრულებულა."
 
 msgid "  (use \"git merge --continue\" to conclude the merge)"
-msgstr ""
+msgstr "  (გაერთიანების დასასრულებლად გამოიყენეთ \"git merge --continue\")"
 
 msgid "You are in the middle of an am session."
 msgstr "ამჟამად მიმდინარეობს git am-ის ოპერაცია."
@@ -1820,17 +1820,17 @@ msgid "The current patch is empty."
 msgstr "მიმდინარე ცვლილებათა ნაკრები ცარიელია."
 
 msgid "  (fix conflicts and then run \"git am --continue\")"
-msgstr ""
+msgstr "  (მოაგვარეთ კონფლიქტები და შემდეგ გაუშვით \"git am --continue\")"
 
 msgid "  (use \"git am --skip\" to skip this patch)"
-msgstr ""
+msgstr "  (ამ ცვლილებათა ნაკრების გამოსატოვებლად გამოიყენეთ \"git am --skip\")"
 
 msgid ""
 "  (use \"git am --allow-empty\" to record this patch as an empty commit)"
-msgstr ""
+msgstr "  (ამ ცვლილებათა ნაკრების ცარიელ კომიტად ჩასაწერად გამოიყენეთ \"git am --allow-empty\")"
 
 msgid "  (use \"git am --abort\" to restore the original branch)"
-msgstr ""
+msgstr "  (საწყისი განშტოების აღსადგენად გამოიყენეთ \"git am --abort\")"
 
 msgid "git-rebase-todo is missing."
 msgstr "git-rebase-todo ფაილი ვერ მოიძებნა."
@@ -1846,7 +1846,7 @@ msgstr[1] ""
 
 #, c-format
 msgid "  (see more in file %s)"
-msgstr ""
+msgstr "  (დამატებითი ინფორმაცია იხილეთ ფაილში %s)"
 
 msgid "No commands remaining."
 msgstr "შესასრულებელი ბრძანებები აღარ დარჩა."
@@ -1858,105 +1858,105 @@ msgstr[0] ""
 msgstr[1] ""
 
 msgid "  (use \"git rebase --edit-todo\" to view and edit)"
-msgstr ""
+msgstr "  (სანახავად და შესაცვლელად გამოიყენეთ \"git rebase --edit-todo\")"
 
 #, c-format
 msgid "You are currently rebasing branch '%s' on '%s'."
-msgstr ""
+msgstr "ამჟამად '%s' განშტოებას '%s'-ზე rebase-ით გადაიტანთ."
 
 msgid "You are currently rebasing."
 msgstr "ამჟამად მიმდინარეობს rebase-ის ოპერაცია."
 
 msgid "  (fix conflicts and then run \"git rebase --continue\")"
-msgstr ""
+msgstr "  (მოაგვარეთ კონფლიქტები და შემდეგ გაუშვით \"git rebase --continue\")"
 
 msgid "  (use \"git rebase --skip\" to skip this patch)"
-msgstr ""
+msgstr "  (ამ ცვლილებათა ნაკრების გამოსატოვებლად გამოიყენეთ \"git rebase --skip\")"
 
 msgid "  (use \"git rebase --abort\" to check out the original branch)"
-msgstr ""
+msgstr "  (საწყის განშტოებაზე დასაბრუნებლად გამოიყენეთ \"git rebase --abort\")"
 
 msgid "  (all conflicts fixed: run \"git rebase --continue\")"
-msgstr ""
+msgstr "  (ყველა კონფლიქტი მოგვარებულია: გაუშვით \"git rebase --continue\")"
 
 #, c-format
 msgid ""
 "You are currently splitting a commit while rebasing branch '%s' on '%s'."
-msgstr ""
+msgstr "ამჟამად კომიტს ყოფთ '%s' განშტოების '%s'-ზე rebase-ის დროს."
 
 msgid "You are currently splitting a commit during a rebase."
 msgstr "rebase-ის დროს კომიტს ყოფთ."
 
 msgid "  (Once your working directory is clean, run \"git rebase --continue\")"
-msgstr ""
+msgstr "  (როგორც კი სამუშაო საქაღალდე სუფთა იქნება, გაუშვით \"git rebase --continue\")"
 
 #, c-format
 msgid "You are currently editing a commit while rebasing branch '%s' on '%s'."
-msgstr ""
+msgstr "ამჟამად კომიტს ცვლით '%s' განშტოების '%s'-ზე rebase-ის დროს."
 
 msgid "You are currently editing a commit during a rebase."
 msgstr "rebase-ის დროს კომიტს ცვლით."
 
 msgid "  (use \"git commit --amend\" to amend the current commit)"
-msgstr ""
+msgstr "  (მიმდინარე კომიტის შესაცვლელად გამოიყენეთ \"git commit --amend\")"
 
 msgid ""
 "  (use \"git rebase --continue\" once you are satisfied with your changes)"
-msgstr ""
+msgstr "  (როდესაც ცვლილებები სასურველ სახეს მიიღებს, გამოიყენეთ \"git rebase --continue\")"
 
 msgid "Cherry-pick currently in progress."
 msgstr "ამჟამად მიმდინარეობს cherry-pick-ის ოპერაცია."
 
 #, c-format
 msgid "You are currently cherry-picking commit %s."
-msgstr ""
+msgstr "ამჟამად cherry-pick-ით %s კომიტი გადმოგაქვთ."
 
 msgid "  (fix conflicts and run \"git cherry-pick --continue\")"
-msgstr ""
+msgstr "  (მოაგვარეთ კონფლიქტები და გაუშვით \"git cherry-pick --continue\")"
 
 msgid "  (run \"git cherry-pick --continue\" to continue)"
-msgstr ""
+msgstr "  (გასაგრძელებლად გაუშვით \"git cherry-pick --continue\")"
 
 msgid "  (all conflicts fixed: run \"git cherry-pick --continue\")"
-msgstr ""
+msgstr "  (ყველა კონფლიქტი მოგვარებულია: გაუშვით \"git cherry-pick --continue\")"
 
 msgid "  (use \"git cherry-pick --skip\" to skip this patch)"
-msgstr ""
+msgstr "  (ამ ცვლილებათა ნაკრების გამოსატოვებლად გამოიყენეთ \"git cherry-pick --skip\")"
 
 msgid "  (use \"git cherry-pick --abort\" to cancel the cherry-pick operation)"
-msgstr ""
+msgstr "  (cherry-pick-ის ოპერაციის გასაუქმებლად გამოიყენეთ \"git cherry-pick --abort\")"
 
 msgid "Revert currently in progress."
 msgstr "ამჟამად მიმდინარეობს revert-ის ოპერაცია."
 
 #, c-format
 msgid "You are currently reverting commit %s."
-msgstr ""
+msgstr "ამჟამად %s კომიტის ცვლილებებს აუქმებთ."
 
 msgid "  (fix conflicts and run \"git revert --continue\")"
-msgstr ""
+msgstr "  (მოაგვარეთ კონფლიქტები და გაუშვით \"git revert --continue\")"
 
 msgid "  (run \"git revert --continue\" to continue)"
-msgstr ""
+msgstr "  (გასაგრძელებლად გაუშვით \"git revert --continue\")"
 
 msgid "  (all conflicts fixed: run \"git revert --continue\")"
-msgstr ""
+msgstr "  (ყველა კონფლიქტი მოგვარებულია: გაუშვით \"git revert --continue\")"
 
 msgid "  (use \"git revert --skip\" to skip this patch)"
-msgstr ""
+msgstr "  (ამ ცვლილებათა ნაკრების გამოსატოვებლად გამოიყენეთ \"git revert --skip\")"
 
 msgid "  (use \"git revert --abort\" to cancel the revert operation)"
-msgstr ""
+msgstr "  (revert-ის ოპერაციის გასაუქმებლად გამოიყენეთ \"git revert --abort\")"
 
 #, c-format
 msgid "You are currently bisecting, started from branch '%s'."
-msgstr ""
+msgstr "ამჟამად bisect-ის ოპერაციას ასრულებთ, რომელიც '%s' განშტოებიდან დაიწყო."
 
 msgid "You are currently bisecting."
 msgstr "ამჟამად მიმდინარეობს bisect-ის ოპერაცია."
 
 msgid "  (use \"git bisect reset\" to get back to the original branch)"
-msgstr ""
+msgstr "  (საწყის განშტოებაზე დასაბრუნებლად გამოიყენეთ \"git bisect reset\")"
 
 msgid "You are in a sparse checkout."
 msgstr "ამჟამად sparse checkout-ის რეჟიმში იმყოფებით."
