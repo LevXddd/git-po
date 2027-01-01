@@ -1431,7 +1431,7 @@ msgid "Could not write new index file."
 msgstr ""
 
 msgid "gone"
-msgstr ""
+msgstr "აღარ არსებობს"
 
 #, c-format
 msgid ""
@@ -1766,13 +1766,13 @@ msgid "unmerged:"
 msgstr "გაუერთიანებელი:"
 
 msgid "new commits, "
-msgstr ""
+msgstr "ახალი კომიტები, "
 
 msgid "modified content, "
-msgstr ""
+msgstr "შეცვლილი შიგთავსი, "
 
 msgid "untracked content, "
-msgstr ""
+msgstr "აღურიცხავი შიგთავსი, "
 
 #, c-format
 msgid "Your stash currently has %d entry"
@@ -1814,7 +1814,7 @@ msgid "  (use \"git merge --continue\" to conclude the merge)"
 msgstr ""
 
 msgid "You are in the middle of an am session."
-msgstr ""
+msgstr "ამჟამად მიმდინარეობს git am-ის ოპერაცია."
 
 msgid "The current patch is empty."
 msgstr "მიმდინარე ცვლილებათა ნაკრები ცარიელია."
@@ -1833,7 +1833,7 @@ msgid "  (use \"git am --abort\" to restore the original branch)"
 msgstr ""
 
 msgid "git-rebase-todo is missing."
-msgstr ""
+msgstr "git-rebase-todo ფაილი ვერ მოიძებნა."
 
 msgid "No commands done."
 msgstr "არცერთი ბრძანება არ შესრულებულა."
@@ -1865,7 +1865,7 @@ msgid "You are currently rebasing branch '%s' on '%s'."
 msgstr ""
 
 msgid "You are currently rebasing."
-msgstr ""
+msgstr "ამჟამად მიმდინარეობს rebase-ის ოპერაცია."
 
 msgid "  (fix conflicts and then run \"git rebase --continue\")"
 msgstr ""
@@ -1885,7 +1885,7 @@ msgid ""
 msgstr ""
 
 msgid "You are currently splitting a commit during a rebase."
-msgstr ""
+msgstr "rebase-ის დროს კომიტს ყოფთ."
 
 msgid "  (Once your working directory is clean, run \"git rebase --continue\")"
 msgstr ""
@@ -1895,7 +1895,7 @@ msgid "You are currently editing a commit while rebasing branch '%s' on '%s'."
 msgstr ""
 
 msgid "You are currently editing a commit during a rebase."
-msgstr ""
+msgstr "rebase-ის დროს კომიტს ცვლით."
 
 msgid "  (use \"git commit --amend\" to amend the current commit)"
 msgstr ""
@@ -1905,7 +1905,7 @@ msgid ""
 msgstr ""
 
 msgid "Cherry-pick currently in progress."
-msgstr ""
+msgstr "ამჟამად მიმდინარეობს cherry-pick-ის ოპერაცია."
 
 #, c-format
 msgid "You are currently cherry-picking commit %s."
@@ -1927,7 +1927,7 @@ msgid "  (use \"git cherry-pick --abort\" to cancel the cherry-pick operation)"
 msgstr ""
 
 msgid "Revert currently in progress."
-msgstr ""
+msgstr "ამჟამად მიმდინარეობს revert-ის ოპერაცია."
 
 #, c-format
 msgid "You are currently reverting commit %s."
@@ -1953,13 +1953,13 @@ msgid "You are currently bisecting, started from branch '%s'."
 msgstr ""
 
 msgid "You are currently bisecting."
-msgstr ""
+msgstr "ამჟამად მიმდინარეობს bisect-ის ოპერაცია."
 
 msgid "  (use \"git bisect reset\" to get back to the original branch)"
 msgstr ""
 
 msgid "You are in a sparse checkout."
-msgstr ""
+msgstr "ამჟამად sparse checkout-ის რეჟიმში იმყოფებით."
 
 #, c-format
 msgid "You are in a sparse checkout with %d%% of tracked files present."
@@ -1981,7 +1981,7 @@ msgid "HEAD detached from "
 msgstr ""
 
 msgid "Not currently on any branch."
-msgstr ""
+msgstr "ამჟამად არცერთ განშტოებაზე არ იმყოფებით."
 
 msgid "Initial commit"
 msgstr "საწყისი კომიტი"
@@ -2056,7 +2056,7 @@ msgid "No commits yet on "
 msgstr ""
 
 msgid "HEAD (no branch)"
-msgstr ""
+msgstr "HEAD (განშტოების გარეშე)"
 
 msgid "different"
 msgstr ""
