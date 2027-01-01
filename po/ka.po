@@ -131,91 +131,91 @@ msgstr "'%s'-ისთვის გაერთიანების შედ�
 #, c-format
 msgid "Recreated %d merge conflict"
 msgid_plural "Recreated %d merge conflicts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ხელახლა შეიქმნა გაერთიანების %d კონფლიქტი"
+msgstr[1] "ხელახლა შეიქმნა გაერთიანების %d კონფლიქტი"
 
 #, c-format
 msgid "Updated %d path from %s"
 msgid_plural "Updated %d paths from %s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d გზა განახლდა %s-დან"
+msgstr[1] "%d გზა განახლდა %s-დან"
 
 #, c-format
 msgid "Updated %d path from the index"
 msgid_plural "Updated %d paths from the index"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d გზა განახლდა ინდექსიდან"
+msgstr[1] "%d გზა განახლდა ინდექსიდან"
 
 #, c-format
 msgid "'%s' cannot be used with updating paths"
-msgstr ""
+msgstr "'%s'-ის გამოყენება გზების განახლებისას შეუძლებელია"
 
 #, c-format
 msgid "Cannot update paths and switch to branch '%s' at the same time."
-msgstr ""
+msgstr "გზების განახლება და '%s' განშტოებაზე გადასვლა ერთდროულად შეუძლებელია."
 
 #, c-format
 msgid "neither '%s' or '%s' is specified"
-msgstr ""
+msgstr "არც '%s' და არც '%s' არ არის მითითებული"
 
 #, c-format
 msgid "'%s' must be used when '%s' is not specified"
-msgstr ""
+msgstr "'%s' უნდა გამოიყენოთ, როდესაც '%s' მითითებული არ არის"
 
 #, c-format
 msgid "'%s' or '%s' cannot be used with %s"
-msgstr ""
+msgstr "'%s' ან '%s' ვერ გამოიყენება %s-თან ერთად"
 
 #, c-format
 msgid "'%s', '%s', or '%s' cannot be used when checking out of a tree"
-msgstr ""
+msgstr "ხიდან ფაილების checkout-ისას '%s', '%s' ან '%s' ვერ გამოიყენება"
 
 #, c-format
 msgid "path '%s' is unmerged"
-msgstr ""
+msgstr "'%s' გზა გაუერთიანებელია"
 
 #, c-format
 msgid "unable to read tree (%s)"
-msgstr ""
+msgstr "ხის წაკითხვა ვერ მოხერხდა (%s)"
 
 msgid "you need to resolve your current index first"
-msgstr ""
+msgstr "ჯერ მიმდინარე ინდექსში არსებული კონფლიქტები უნდა მოაგვაროთ"
 
 #, c-format
 msgid "Can not do reflog for '%s': %s\n"
-msgstr ""
+msgstr "'%s'-ისთვის reflog-ის ჩანაწერის შექმნა ვერ მოხერხდა: %s\n"
 
 msgid "HEAD is now at"
-msgstr ""
+msgstr "HEAD ახლა მდებარეობს"
 
 msgid "unable to update HEAD"
-msgstr ""
+msgstr "HEAD-ის განახლება ვერ მოხერხდა"
 
 #, c-format
 msgid "Reset branch '%s'\n"
-msgstr ""
+msgstr "'%s' განშტოებაზე reset შესრულდა\n"
 
 #, c-format
 msgid "Already on '%s'\n"
-msgstr ""
+msgstr "უკვე '%s' განშტოებაზე იმყოფებით\n"
 
 #, c-format
 msgid "Switched to and reset branch '%s'\n"
-msgstr ""
+msgstr "'%s' განშტოებაზე გადაერთეთ და შესრულდა reset\n"
 
 #, c-format
 msgid "Switched to a new branch '%s'\n"
-msgstr ""
+msgstr "ახალ განშტოებაზე გადაერთეთ: '%s'\n"
 
 #, c-format
 msgid "Switched to branch '%s'\n"
-msgstr ""
+msgstr "'%s' განშტოებაზე გადაერთეთ\n"
 
 #, c-format
 msgid " ... and %d more.\n"
 msgid_plural " ... and %d more.\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] " ... და კიდევ %d.\n"
+msgstr[1] " ... და კიდევ %d.\n"
 
 #, c-format
 msgid ""
@@ -228,8 +228,8 @@ msgid_plural ""
 "any of your branches:\n"
 "\n"
 "%s\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "გაფრთხილება: უკან ტოვებთ %d კომიტს, რომელიც არცერთ თქვენს\nგანშტოებასთან არ არის დაკავშირებული:\n\n%s\n"
+msgstr[1] "გაფრთხილება: უკან ტოვებთ %d კომიტს, რომლებიც არცერთ თქვენს\nგანშტოებასთან არ არის დაკავშირებული:\n\n%s\n"
 
 #, c-format
 msgid ""
@@ -244,29 +244,29 @@ msgid_plural ""
 "\n"
 " git branch <new-branch-name> %s\n"
 "\n"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "თუ მისი შენარჩუნება ახალი განშტოების შექმნით გსურთ, ამის გაკეთება ახლა\nშეგიძლიათ შემდეგი ბრძანებით:\n\n git branch <new-branch-name> %s\n\n"
+msgstr[1] "თუ მათი შენარჩუნება ახალი განშტოების შექმნით გსურთ, ამის გაკეთება ახლა\nშეგიძლიათ შემდეგი ბრძანებით:\n\n git branch <new-branch-name> %s\n\n"
 
 msgid "internal error in revision walk"
-msgstr ""
+msgstr "კომიტების ისტორიის გადავლაში შიდა შეცდომაა"
 
 msgid "Previous HEAD position was"
-msgstr ""
+msgstr "HEAD-ის წინა მდებარეობა იყო"
 
 msgid "You are on a branch yet to be born"
-msgstr ""
+msgstr "იმ განშტოებაზე იმყოფებით, რომელზეც ჯერ არცერთი კომიტი არ შექმნილა"
 
 #, c-format
 msgid "The following paths have local changes:\n"
-msgstr ""
+msgstr "შემდეგ გზებზე ადგილობრივი ცვლილებებია:\n"
 
 #, c-format
 msgid "Branch name '%s' appears in multiple remotes:"
-msgstr ""
+msgstr "განშტოების სახელი '%s' რამდენიმე დისტანციურ რეპოზიტორიაში გვხვდება:"
 
 #, c-format
 msgid "  %s"
-msgstr ""
+msgstr "  %s"
 
 #, c-format
 msgid ""
@@ -284,79 +284,79 @@ msgstr ""
 msgid ""
 "'%s' could be both a local file and a tracking branch.\n"
 "Please use -- (and optionally --no-guess) to disambiguate"
-msgstr ""
+msgstr "'%s' შეიძლება იყოს როგორც ადგილობრივი ფაილი, ისე თვალთვალის განშტოება.\nმათ გასარჩევად გამოიყენეთ -- (სურვილისამებრ, --no-guess-თან ერთად)"
 
 #, c-format
 msgid "'%s' matched multiple (%d) remote tracking branches"
-msgstr ""
+msgstr "'%s' რამდენიმე (%d) დისტანციური თვალთვალის განშტოებას ემთხვევა"
 
 msgid "only one reference expected"
-msgstr ""
+msgstr "მოსალოდნელია მხოლოდ ერთი მითითება"
 
 #, c-format
 msgid "only one reference expected, %d given."
 msgid_plural "only one reference expected, %d given."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "მოსალოდნელია მხოლოდ ერთი მითითება, მოცემულია %d."
+msgstr[1] "მოსალოდნელია მხოლოდ ერთი მითითება, მოცემულია %d."
 
 #, c-format
 msgid "invalid reference: %s"
-msgstr ""
+msgstr "არასწორი მითითება: %s"
 
 #, c-format
 msgid "reference is not a tree: %s"
-msgstr ""
+msgstr "მითითება ხეს არ შეესაბამება: %s"
 
 #, c-format
 msgid "a branch is expected, got tag '%s'"
-msgstr ""
+msgstr "მოსალოდნელია განშტოება, მიღებულია ჭდე '%s'"
 
 #, c-format
 msgid "a branch is expected, got remote branch '%s'"
-msgstr ""
+msgstr "მოსალოდნელია განშტოება, მიღებულია დისტანციური განშტოება '%s'"
 
 #, c-format
 msgid "a branch is expected, got '%s'"
-msgstr ""
+msgstr "მოსალოდნელია განშტოება, მიღებულია '%s'"
 
 #, c-format
 msgid "a branch is expected, got commit '%s'"
-msgstr ""
+msgstr "მოსალოდნელია განშტოება, მიღებულია კომიტი '%s'"
 
 msgid ""
 "If you want to detach HEAD at the commit, try again with the --detach option."
-msgstr ""
+msgstr "თუ გსურთ HEAD-ის განშტოებისგან განცალკევება მითითებულ კომიტზე, ხელახლა სცადეთ --detach პარამეტრით."
 
 msgid ""
 "cannot switch branch while merging\n"
 "Consider \"git merge --quit\" or \"git worktree add\"."
-msgstr ""
+msgstr "გაერთიანებისას განშტოების შეცვლა შეუძლებელია.\nშეგიძლიათ გამოიყენოთ \"git merge --quit\" ან \"git worktree add\"."
 
 msgid ""
 "cannot switch branch in the middle of an am session\n"
 "Consider \"git am --quit\" or \"git worktree add\"."
-msgstr ""
+msgstr "am-ის ოპერაციის დროს განშტოების შეცვლა შეუძლებელია.\nშეგიძლიათ გამოიყენოთ \"git am --quit\" ან \"git worktree add\"."
 
 msgid ""
 "cannot switch branch while rebasing\n"
 "Consider \"git rebase --quit\" or \"git worktree add\"."
-msgstr ""
+msgstr "rebase-ის დროს განშტოების შეცვლა შეუძლებელია.\nშეგიძლიათ გამოიყენოთ \"git rebase --quit\" ან \"git worktree add\"."
 
 msgid ""
 "cannot switch branch while cherry-picking\n"
 "Consider \"git cherry-pick --quit\" or \"git worktree add\"."
-msgstr ""
+msgstr "cherry-pick-ის დროს განშტოების შეცვლა შეუძლებელია.\nშეგიძლიათ გამოიყენოთ \"git cherry-pick --quit\" ან \"git worktree add\"."
 
 msgid ""
 "cannot switch branch while reverting\n"
 "Consider \"git revert --quit\" or \"git worktree add\"."
-msgstr ""
+msgstr "revert-ის დროს განშტოების შეცვლა შეუძლებელია.\nშეგიძლიათ გამოიყენოთ \"git revert --quit\" ან \"git worktree add\"."
 
 msgid "you are switching branch while bisecting"
-msgstr ""
+msgstr "bisect-ის დროს განშტოებას ცვლით"
 
 msgid "paths cannot be used with switching branches"
-msgstr ""
+msgstr "განშტოებებს შორის გადასვლისას გზების გამოყენება შეუძლებელია"
 
 #, c-format
 msgid "'%s' cannot be used with switching branches"
